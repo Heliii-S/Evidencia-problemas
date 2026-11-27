@@ -25,6 +25,6 @@ En este apartado se incluye el acceso directo a los problemas resueltos, el cód
 ### 3. Estructuras No Lineales
 * **Problema:** 1042. Flower Planting With No Adjacent
 * **Plataforma:** [LeetCode - Flower Planting With No Adjacent](https://leetcode.com/problems/flower-planting-with-no-adjacent/description/)
-* **Código:** El código se encuentra en este repositorio de GitHub.
-* **Explicación:** 🎥 [Enlace al video de explicación](link irá aquí) //aún no hay link
+* **Código:** El código se encuentra en este repositorio de GitHub y [aquí](/flores.cpp)
+* **Explicación:** 🎥 [Enlace al video de explicación]([link irá aquí](https://drive.google.com/file/d/1-MMOPiesXeGvpe0vYEfD4UQ6X7-y0cXQ/view?usp=sharing))
 
